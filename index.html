@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vianočná kapustnica | SPOT Bistro &amp; Kantína</title>
+<meta name="description" content="Poctivá vianočná kapustnica s údenými rebrami, krkovičkou, klobásou, hríbmi a slivkami. Dovezieme horúcu aj s chlebom. 8,90 € / porcia, od 10 porcií.">
+<meta property="og:title" content="Vianočná kapustnica | SPOT Bistro &amp; Kantína">
+<meta property="og:description" content="Horúca vianočná kapustnica aj s chlebom až k vám. 8,90 € / porcia, minimálny odber 10 porcií.">
+<meta property="og:image" content="kapustnica-poster.jpg">
+<link rel="icon" type="image/png" href="https://spot-bistro.sk/assets/favicon/favicon-96x96.png" sizes="96x96">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Vizualita podľa spot-bistro.sk: krémové pozadie, rám so šalviovými linkami, šalviové pásy so vzorom,
+   sivé nadpisy Public Sans 500 v kapitálkach, tmavozelená ako akcent, pätička Josefin Sans. */
+:root{--cream:#f8f4ee;--paper:#f9f4ed;--sage:#617c63;--green:#1f4331;--grey:#606060;--ink:#222;--taupe:#9a8c81;--line:2px solid var(--sage)}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--cream);scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;color:var(--grey);font:16px/1.6 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img,video{max-width:100%;display:block}
+h1,h2,h3,p{margin:0}
+.pattern{position:relative;background:var(--sage);color:#fff}
+.pattern::before,.pattern::after{content:"";position:absolute;left:0;width:100%;height:18px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg%20width%3D%2214%22%20height%3D%227%22%20viewBox%3D%220%200%2014%207%22%20fill%3D%22none%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M5.47319%20-4.5L1%20-0.377341V-0.176168L5.69146%20-4.5H5.47319ZM8.3409%20-4.5L13%20-0.205997V-0.40717L8.55918%20-4.5H8.3409ZM13%202.17617L8.30854%206.5H8.52681L13%202.37734V2.17617ZM1%202.206V2.40717L5.44082%206.5H5.6591L1%202.206Z%22%20stroke%3D%22%23F5F2EB%22%20stroke-linecap%3D%22square%22/%3E%3C/svg%3E") center top/12px auto repeat-x}
+.pattern::after{top:0}.pattern::before{bottom:0;rotate:180deg}
+.kicker{font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--green)}
+.h2{font-size:clamp(26px,3vw,35px);line-height:1.3;font-weight:500;text-transform:uppercase;color:var(--grey);text-wrap:balance}
+.lead{font-size:16px;line-height:1.6;letter-spacing:1px;color:var(--grey)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.site-header{max-width:1290px;margin:60px auto 50px;padding:0 20px}
+.site-header .row{display:flex;align-items:center;justify-content:space-around;gap:12px;padding:10px 14px}
+.site-header a{color:#606060;font-size:14px;letter-spacing:3px;line-height:19px;text-transform:uppercase;text-decoration:none;font-weight:700}
+.site-header a:hover{color:var(--sage)}
+.site-header a.logo{display:block;background:var(--paper);width:148px;padding:8px}
+.site-header a.logo svg{display:block;width:100%;height:auto}
+.site-header a.logo:hover svg path{fill:var(--sage)}
+.site-header a.active{background:#606060;color:#efefef;padding:.45em 1.2em}
+.site-header .group{display:flex;align-items:center;background:var(--paper);height:35px;padding-inline:10px}
+.site-header .group a{letter-spacing:0}
+.site-header .group i{display:inline-block;width:2px;height:10px;background:#636363;margin:0 20px}
+.menu-btn{display:none;background:none;border:0;font:700 14px "Public Sans",sans-serif;letter-spacing:1px;color:#efefef;background:#606060;padding:.6em 1.1em;cursor:pointer;min-height:40px}
+@media(max-width:1140px){.site-header a{letter-spacing:1px}.site-header .group i{margin:0 10px}}
+@media(max-width:1023px){.site-header{margin:30px auto}.site-header .group{display:none}}
+@media(max-width:768px){.site-header{margin:20px auto}.site-header .row{justify-content:space-between;padding:10px 0}.site-header .hide-m{display:none}.menu-btn{display:block}.site-header a.logo{width:120px}}
+.mnav{position:fixed;inset:0;z-index:100;display:none}
+.mnav.open{display:block}
+.mnav .shade{position:absolute;inset:0;background:rgba(0,0,0,.35);border:0;width:100%;cursor:pointer}
+.mnav nav{position:absolute;right:0;top:0;height:100%;width:min(300px,85vw);background:#767675;padding:3.5em 1.2em 2em;display:flex;flex-direction:column}
+.mnav nav a{color:#fff;text-decoration:none;text-transform:uppercase;font-weight:700;letter-spacing:1px;font-size:14px;padding:.9em .6em}
+.mnav .x{position:absolute;right:14px;top:12px;width:40px;height:40px;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+</style>
+<header class="site-header">
+  <div class="row">
+    <a href="https://spot-bistro.sk/#denne-menu" class="active">Denné menu</a>
+    <a href="https://spot-bistro.sk/ranajky" class="hide-m">Raňajky</a>
+    <a href="https://spot-bistro.sk/obedy" class="hide-m">Obedy</a>
+    <a href="https://spot-bistro.sk/catering" class="hide-m">Catering</a>
+    <a href="https://spot-bistro.sk/" class="logo" aria-label="SPOT Bistro &amp; Kantína – domov"><svg fill="none" height="64" viewBox="0 0 148 64" width="148" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#clip0_6_6297)"> <path d="M128.395 39.7732V7.65529H116.546V0.614258H147.917V7.65529H136.339V39.7732H128.395Z" fill="#1F4331"></path> <path d="M93.4678 40.3149C89.762 40.3149 86.5535 39.5115 83.8424 37.9047C81.149 36.2799 79.0613 33.978 77.5788 30.9991C76.115 28.0022 75.3828 24.4275 75.3828 20.2751C75.3828 16.1046 76.1236 12.5119 77.6061 9.49691C79.1064 6.48189 81.2123 4.16195 83.9234 2.53711C86.6349 0.894208 89.8165 0.0727539 93.4678 0.0727539C97.1012 0.0727539 100.264 0.885182 102.958 2.51003C105.651 4.1349 107.729 6.4548 109.194 9.46982C110.676 12.4848 111.417 16.0866 111.417 20.2751C111.417 24.4094 110.685 27.9751 109.221 30.972C107.775 33.969 105.705 36.2799 103.012 37.9047C100.318 39.5115 97.1372 40.3149 93.4678 40.3149ZM93.4678 33.8155C95.3839 33.8155 97.0375 33.3642 98.4295 32.4615C99.8396 31.5407 100.924 30.0964 101.683 28.1285C102.442 26.1426 102.822 23.5609 102.822 20.3834C102.822 17.1157 102.433 14.4707 101.656 12.4487C100.897 10.4267 99.8123 8.94626 98.4026 8.00744C97.0107 7.05058 95.3657 6.57215 93.4678 6.57215C91.5698 6.57215 89.9158 7.05058 88.506 8.00744C87.0959 8.94626 86.0024 10.4357 85.2252 12.4758C84.4476 14.4978 84.059 17.1337 84.059 20.3834C84.059 23.579 84.4476 26.1607 85.2252 28.1285C86.0024 30.0964 87.0959 31.5407 88.506 32.4615C89.9158 33.3642 91.5698 33.8155 93.4678 33.8155Z" fill="#1F4331"></path> <path d="M40.4736 39.7732V0.614258H54.8981C57.7543 0.614258 60.3121 1.11074 62.5714 2.10371C64.831 3.07862 66.6116 4.52293 67.913 6.43665C69.2326 8.35038 69.8924 10.6884 69.8924 13.4506C69.8924 16.0504 69.314 18.271 68.1569 20.1125C67.0002 21.954 65.3734 23.3622 63.2766 24.3371C61.1976 25.312 58.7486 25.7995 55.9287 25.7995H48.4452V39.7732H40.4736ZM48.3638 19.6792H55.7117C57.7002 19.6792 59.3269 19.0473 60.5924 17.7835C61.8574 16.5017 62.4903 14.922 62.4903 13.0444C62.4903 11.0946 61.8214 9.55093 60.4836 8.41355C59.1463 7.25812 57.5191 6.68039 55.6034 6.68039H48.3638V19.6792Z" fill="#1F4331"></path> <path d="M16.4051 40.315C14.453 40.315 12.5459 40.0712 10.6841 39.5838C8.8223 39.0963 7.12315 38.3652 5.58668 37.3903C4.05023 36.4154 2.78491 35.1967 1.79073 33.7343C0.814625 32.272 0.227156 30.5568 0.0283203 28.5889H8.13542C8.40653 29.7805 8.92172 30.7825 9.6809 31.5949C10.4582 32.4073 11.4524 33.0302 12.6634 33.4635C13.8926 33.8968 15.2935 34.1135 16.8661 34.1135C18.1133 34.1135 19.2973 33.9329 20.418 33.5719C21.5387 33.2108 22.4516 32.6601 23.1566 31.9199C23.8615 31.1797 24.214 30.2499 24.214 29.1306C24.214 27.7946 23.7259 26.7926 22.7498 26.1246C21.7737 25.4385 20.4451 24.8969 18.7641 24.4998L11.4162 22.902C9.33744 22.4687 7.52081 21.8007 5.96627 20.898C4.42984 19.9772 3.24585 18.7857 2.41435 17.3233C1.58286 15.8429 1.16711 14.0465 1.16711 11.9342C1.16711 9.49696 1.83592 7.39367 3.17354 5.62438C4.52922 3.85509 6.36397 2.50104 8.67769 1.56224C11.0095 0.605381 13.6215 0.126953 16.5136 0.126953C19.7854 0.126953 22.5419 0.659546 24.7834 1.72472C27.0429 2.77185 28.7691 4.19813 29.9622 6.00351C31.1552 7.79084 31.7607 9.78579 31.7788 11.9884H23.8615C23.7169 10.6343 23.3012 9.55109 22.6142 8.73866C21.9274 7.90819 21.0416 7.31241 19.9571 6.95133C18.8906 6.5722 17.6705 6.38264 16.2967 6.38264C13.9288 6.38264 12.2025 6.86107 11.118 7.81793C10.0334 8.77479 9.49111 9.88509 9.49111 11.1489C9.49111 12.3404 9.89782 13.3063 10.7112 14.0465C11.5427 14.7687 12.8713 15.3194 14.697 15.6985L21.5026 17.1608C24.0332 17.6483 26.0848 18.4246 27.6574 19.4898C29.2301 20.5369 30.3779 21.8097 31.1009 23.3082C31.824 24.8067 32.1855 26.4857 32.1855 28.3453C32.1855 30.7103 31.5076 32.7955 30.1519 34.6009C28.8143 36.3883 26.9616 37.7874 24.5936 38.7985C22.2256 39.8095 19.4962 40.315 16.4051 40.315Z" fill="#1F4331"></path> <path d="M147.918 44.4438H0.0283203V45.2697H147.918V44.4438Z" fill="#1F4331"></path> <path d="M138.088 63.6612L142.1 52.5615H143.914L147.917 63.6612H146.258L145.212 60.7519H140.809L139.756 63.6612H138.088ZM141.216 59.2625H144.782L142.999 54.1582L141.216 59.2625Z" fill="#1F4331"></path> <path d="M126.85 63.6612V52.5615H128.44L134.097 60.8361V52.5615H135.749V63.6612H134.274L128.494 55.2099V63.6612H126.85Z" fill="#1F4331"></path> <path d="M122.031 63.6606V52.5614H123.676V63.6606H122.031ZM122.177 51.6327L123.76 49.3989H125.566L123.415 51.6327H122.177Z" fill="#1F4331"></path> <path d="M114.906 63.6612V54.0583H111.387V52.5615H119.925V54.0583H116.566V63.6612H114.906Z" fill="#1F4331"></path> <path d="M100.387 63.6612V52.5615H101.978L107.634 60.8361V52.5615H109.286V63.6612H107.811L102.031 55.2099V63.6612H100.387Z" fill="#1F4331"></path> <path d="M88.209 63.6612L92.2207 52.5615H94.0343L98.0386 63.6612H96.3783L95.3332 60.7519H90.9296L89.8767 63.6612H88.209ZM91.3368 59.2625H94.9029L93.1199 54.1582L91.3368 59.2625Z" fill="#1F4331"></path> <path d="M77.8408 63.6612V52.5615H79.5548V58.1266L84.2809 52.5615H86.2177L82.5905 56.9061L86.5559 63.6612H84.727L81.399 58.1035L79.5548 60.2452V63.6612H77.8408Z" fill="#1F4331"></path> <path d="M64.9504 63.7375C64.2025 63.7375 63.5749 63.6174 63.0677 63.3766C62.5604 63.1314 62.1789 62.7936 61.9226 62.3638C61.6662 61.9339 61.5381 61.4372 61.5381 60.8744C61.5381 60.3831 61.6357 59.9433 61.8304 59.5544C62.03 59.1601 62.3273 58.7967 62.7217 58.4643C63.1214 58.1315 63.6208 57.8066 64.2203 57.4895C63.9387 57.1876 63.6952 56.9011 63.4902 56.6298C63.2856 56.3536 63.1264 56.0744 63.014 55.7932C62.9061 55.5067 62.8523 55.1995 62.8523 54.8721C62.8523 54.4063 62.978 53.9868 63.2289 53.6131C63.4803 53.2394 63.8284 52.9426 64.2744 52.7229C64.7201 52.5028 65.2373 52.3926 65.8268 52.3926C66.3952 52.3926 66.9178 52.4925 67.3944 52.6919C67.8711 52.8864 68.2527 53.1626 68.5396 53.521C68.8265 53.8741 68.9699 54.2911 68.9699 54.7721C68.9699 54.9819 68.9265 55.2045 68.8393 55.4398C68.7574 55.6702 68.6189 55.9134 68.4242 56.169C68.2295 56.425 67.9658 56.6884 67.6325 56.9597C67.2998 57.226 66.8847 57.4944 66.3878 57.7657L68.6318 60.3909C68.719 60.2476 68.8289 60.0404 68.9621 59.7691C69.0956 59.4978 69.2184 59.1782 69.3312 58.8095C69.4437 58.4412 69.5156 58.037 69.5462 57.5968H71.1912C71.1039 58.1034 70.9679 58.577 70.7835 59.0168C70.5992 59.452 70.3867 59.8636 70.1456 60.2526C69.91 60.6366 69.6744 61.0074 69.4387 61.3658L71.3983 63.6607H69.4925L68.4474 62.4633C67.8736 62.9187 67.2894 63.2462 66.6949 63.446C66.1009 63.6405 65.5192 63.7375 64.9504 63.7375ZM65.327 62.4402C65.7218 62.4402 66.1265 62.3535 66.5416 62.1792C66.9562 62.0054 67.32 61.77 67.6325 61.4731L65.043 58.4643C64.5456 58.7406 64.1335 59.0758 63.8056 59.4697C63.4774 59.8636 63.3315 60.3117 63.3674 60.8129C63.3877 61.1507 63.4902 61.4426 63.6746 61.6883C63.8643 61.9286 64.1025 62.1156 64.3894 62.2486C64.6816 62.3766 64.9942 62.4402 65.327 62.4402ZM65.673 56.8829C66.1596 56.5963 66.5337 56.3379 66.795 56.1079C67.0612 55.8725 67.2431 55.6524 67.3407 55.4476C67.4378 55.2379 67.4866 55.0281 67.4866 54.8184C67.4866 54.4959 67.4072 54.235 67.2485 54.0351C67.0947 53.8357 66.895 53.6924 66.649 53.6053C66.408 53.5132 66.1571 53.4698 65.8958 53.4748C65.4448 53.4802 65.0967 53.6106 64.8507 53.8662C64.6097 54.1222 64.4894 54.4241 64.4894 54.7721C64.4894 55.0025 64.5382 55.2325 64.6353 55.4629C64.7379 55.688 64.8582 55.8981 64.9967 56.0926C65.1351 56.2817 65.2658 56.4432 65.3886 56.5761L65.673 56.8829Z" fill="#1F4331"></path> <path d="M50.7966 63.8142C49.7875 63.8142 48.914 63.5916 48.176 63.1465C47.4435 62.696 46.8771 62.0486 46.4777 61.2042C46.0829 60.3549 45.8857 59.3313 45.8857 58.1339C45.8857 56.9265 46.0858 55.898 46.4852 55.0482C46.8899 54.1939 47.4588 53.5411 48.1913 53.0911C48.9293 52.6356 49.7974 52.4077 50.7966 52.4077C51.7904 52.4077 52.6516 52.6356 53.3788 53.0911C54.1117 53.5411 54.6752 54.1939 55.0696 55.0482C55.4694 55.898 55.669 56.9265 55.669 58.1339C55.669 59.3313 55.4718 60.3524 55.0775 61.1968C54.6831 62.0412 54.1192 62.6882 53.3866 63.1387C52.659 63.5891 51.7958 63.8142 50.7966 63.8142ZM50.7966 62.4095C51.4424 62.4095 51.993 62.2612 52.449 61.9644C52.91 61.6675 53.2609 61.2042 53.502 60.5749C53.7426 59.9457 53.8633 59.1397 53.8633 58.157C53.8633 57.1491 53.7401 56.3249 53.4941 55.6853C53.2535 55.0458 52.9025 54.575 52.4412 54.2732C51.9852 53.966 51.437 53.8124 50.7966 53.8124C50.1562 53.8124 49.6031 53.966 49.1368 54.2732C48.6754 54.58 48.3195 55.0536 48.0685 55.6932C47.8172 56.3328 47.6919 57.154 47.6919 58.157C47.6919 59.1446 47.8172 59.9531 48.0685 60.5828C48.3195 61.2071 48.6754 61.6675 49.1368 61.9644C49.6031 62.2612 50.1562 62.4095 50.7966 62.4095Z" fill="#1F4331"></path> <path d="M35.8271 63.6612V52.5615H40.2385C41.0633 52.5615 41.7475 52.6895 42.2903 52.9455C42.8335 53.1962 43.2383 53.5546 43.5045 54.0199C43.7712 54.4857 43.9043 55.0361 43.9043 55.6703C43.9043 56.269 43.8017 56.7682 43.5971 57.167C43.397 57.5663 43.1357 57.8913 42.8129 58.1419C42.4954 58.393 42.1597 58.5899 41.8062 58.7332L43.958 63.6612H42.2291L40.2615 59.0173H37.4718V63.6612H35.8271ZM37.4718 57.689H39.7927C40.5664 57.689 41.1658 57.523 41.5913 57.1902C42.0162 56.8524 42.2291 56.3714 42.2291 55.7471C42.2291 55.1331 42.0344 54.6673 41.645 54.3502C41.2606 54.0327 40.738 53.8741 40.0771 53.8741H37.4718V57.689Z" fill="#1F4331"></path> <path d="M28.7025 63.6612V54.0583H25.1826V52.5615H33.7209V54.0583H30.3625V63.6612H28.7025Z" fill="#1F4331"></path> <path d="M19.5722 63.8141C19.0291 63.8141 18.5066 63.7476 18.0044 63.6147C17.5075 63.4817 17.054 63.2848 16.6442 63.0238C16.2394 62.7575 15.9038 62.4276 15.6374 62.0337C15.3761 61.6393 15.2121 61.179 15.1455 60.6517H16.8593C16.9464 61.051 17.1181 61.3862 17.3742 61.6575C17.6355 61.9288 17.9609 62.1332 18.3503 62.2715C18.7448 62.4094 19.1803 62.4788 19.6568 62.4788C20.0974 62.4788 20.5047 62.4094 20.8787 62.2715C21.2527 62.1332 21.555 61.9337 21.7856 61.6728C22.0161 61.4118 22.1314 61.0918 22.1314 60.7132C22.1314 60.2883 21.9879 59.9535 21.701 59.7078C21.4193 59.4571 20.994 59.2573 20.4253 59.1091L18.1966 58.5562C17.6586 58.4282 17.1847 58.2469 16.7748 58.0112C16.3649 57.7709 16.0473 57.4562 15.8218 57.0673C15.5964 56.6734 15.4837 56.187 15.4837 55.6089C15.4837 54.9639 15.6604 54.4036 16.014 53.928C16.3726 53.4469 16.8568 53.0757 17.4665 52.8148C18.0813 52.5538 18.7755 52.4233 19.5492 52.4233C20.4356 52.4233 21.181 52.574 21.7856 52.8763C22.3953 53.1781 22.8564 53.5774 23.1689 54.0737C23.4866 54.5651 23.648 55.0998 23.6531 55.6778H21.9777C21.9316 55.2071 21.7907 54.8335 21.555 54.5572C21.3245 54.2756 21.0299 54.0737 20.6712 53.9507C20.3177 53.828 19.9257 53.7665 19.4954 53.7665C18.7371 53.7665 18.1658 53.9354 17.7816 54.2731C17.4024 54.6059 17.2129 55.0023 17.2129 55.4631C17.2129 55.8876 17.3512 56.2229 17.6279 56.4686C17.9096 56.7142 18.3247 56.9033 18.8729 57.0363L21.0247 57.5661C21.701 57.7147 22.2416 57.9372 22.6463 58.2341C23.0562 58.5256 23.3508 58.8708 23.5301 59.2701C23.7095 59.664 23.7991 60.0967 23.7991 60.5674C23.7991 61.1967 23.6224 61.757 23.2688 62.2484C22.9153 62.7344 22.4209 63.1184 21.7856 63.4C21.1554 63.6762 20.4176 63.8141 19.5722 63.8141Z" fill="#1F4331"></path> <path d="M10.8799 63.6612V52.5615H12.5245V63.6612H10.8799Z" fill="#1F4331"></path> <path d="M0.0283203 63.6612V52.5615H3.72493C5.10316 52.5615 6.14064 52.8097 6.83744 53.3064C7.53937 53.8027 7.89035 54.5191 7.89035 55.4556C7.89035 56.0336 7.73917 56.5328 7.43689 56.9523C7.13973 57.3669 6.61714 57.7146 5.86912 57.9962C6.30973 58.0936 6.67861 58.234 6.97577 58.4186C7.27297 58.5973 7.50609 58.8046 7.67513 59.04C7.84934 59.2753 7.97229 59.5313 8.04406 59.8076C8.12091 60.0842 8.15932 60.3708 8.15932 60.6672C8.15932 61.6755 7.80325 62.4278 7.09107 62.9242C6.38402 63.4155 5.30552 63.6612 3.85557 63.6612H0.0283203ZM1.67296 62.3254H3.86326C4.72402 62.3254 5.37725 62.1797 5.82298 61.8878C6.26876 61.5909 6.49163 61.1483 6.49163 60.5599C6.49163 60.135 6.38145 59.7873 6.16115 59.5161C5.94085 59.2448 5.64369 59.0453 5.26968 58.9173C4.89563 58.7893 4.47808 58.7253 4.01696 58.7253H1.67296V62.3254ZM1.67296 57.3669H4.01696C4.29362 57.3669 4.56519 57.3388 4.83159 57.2822C5.09803 57.2261 5.3414 57.134 5.56171 57.006C5.78201 56.8731 5.95879 56.6963 6.09199 56.4763C6.22519 56.2562 6.29179 55.9878 6.29179 55.6703C6.29179 55.0666 6.06379 54.6186 5.6078 54.3271C5.15181 54.0356 4.56006 53.8894 3.83252 53.8894H1.67296V57.3669Z" fill="#1F4331"></path> </g> <defs> <clipPath id="clip0_6_6297"> <rect fill="white" height="64" width="148"></rect> </clipPath> </defs> </svg></a>
+    <div class="group"><a href="https://www.instagram.com/spot_bistro/" target="_blank" rel="noreferrer">Instagram</a><i></i><a href="https://www.facebook.com/spot.bistro.kantina/" target="_blank" rel="noreferrer">Facebook</a></div>
+    <a href="https://spot-bistro.sk/kto-sme" class="hide-m">Kto sme?</a>
+    <a href="https://spot-bistro.sk/kontakt" class="hide-m">Kontakt</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav">Menu</button>
+  </div>
+</header>
+<div class="mnav" id="mnav" aria-hidden="true">
+  <button class="shade" type="button" aria-label="Zavrieť menu"></button>
+  <nav aria-label="Hlavné menu">
+    <button class="x" type="button" aria-label="Zavrieť menu">×</button>
+    <a href="https://spot-bistro.sk/#denne-menu">Denné menu</a>
+    <a href="#objednavka">Objednať kapustnicu</a>
+    <a href="https://spot-bistro.sk/kto-sme">Bistro SPOT – miesto stretávania</a>
+    <a href="https://spot-bistro.sk/ranajky">Raňajky</a>
+    <a href="https://spot-bistro.sk/obedy">Obedy</a>
+    <a href="https://spot-bistro.sk/catering">Catering u nás</a>
+    <a href="https://spot-bistro.sk/kontakt">Kontakt</a>
+  </nav>
+</div>
+
+<style>
+.wrap{max-width:1290px;margin:0 auto;border:var(--line);background:transparent}
+@media(max-width:1330px){.wrap{margin-inline:20px}}
+@media(max-width:600px){.wrap{margin-inline:10px}}
+.topinfo{text-align:center;padding:28px 20px 32px;font-size:clamp(18px,2.4vw,28px);line-height:1.4;color:var(--grey)}
+.topinfo span{color:var(--green);margin-right:18px}
+.topband a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:66px;padding:8px 20px;color:#fff;text-decoration:none;text-transform:uppercase;font-weight:600;font-size:clamp(13px,1.6vw,19px);letter-spacing:1px;text-align:center}
+</style>
+<div class="wrap">
+  <section class="topinfo" aria-label="Otváracie hodiny"><span>OTVÁRACIE HODINY</span>Po – Pi 07:30 – 15:00</section>
+  <style>
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;background:var(--grey);color:#fff;text-decoration:none;text-transform:uppercase;font-size:15px;letter-spacing:3px;font-weight:600;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--green)}
+.btn.green{background:var(--green)}.btn.green:hover{background:var(--sage)}
+.btn.ghost{background:transparent;color:var(--green);border:var(--line)}.btn.ghost:hover{background:var(--paper)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--taupe);outline-offset:2px}
+.order-form{padding:clamp(28px,4vw,56px) clamp(20px,4vw,56px);background:var(--paper);scroll-margin-top:20px}
+.order-form .h2{margin:8px 0 10px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.fgrid label{display:flex;flex-direction:column;gap:7px;font-weight:600;font-size:14px;letter-spacing:1px;text-transform:uppercase;color:var(--grey)}
+.fgrid .full{grid-column:1/-1}
+.fgrid .opt{text-transform:none;font-weight:400;letter-spacing:0}
+.fgrid input,.fgrid select,.fgrid textarea{font:16px "Public Sans",sans-serif;color:var(--ink);background:#fff;border:var(--line);border-radius:0;padding:13px 14px;width:100%;letter-spacing:0;text-transform:none}
+.fgrid textarea{resize:vertical}
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.estimate{margin:22px 0 16px;font-size:18px;color:var(--grey)}
+.estimate strong{color:var(--green);font-size:24px;white-space:nowrap}
+.estimate small{display:block;font-size:13px;margin-top:4px;letter-spacing:.5px}
+.formerr{background:#fdecea;color:#8a1c12;padding:12px 14px;font-weight:600;margin-top:14px}
+.formnote{font-size:13px;margin-top:12px;letter-spacing:.5px}
+.formok{border:var(--line);background:#fff;padding:26px;margin-top:20px}
+.formok h3{color:var(--green);font-size:22px;font-weight:600;margin-bottom:8px}
+.formok a{color:var(--green);font-weight:700}
+.btn[disabled]{opacity:.6;cursor:wait}
+.faq-list{max-width:860px;margin:0 auto}
+.faq details{border-bottom:var(--line);padding:18px 4px}
+.faq details:first-child{border-top:var(--line)}
+.faq summary{font-size:18px;font-weight:600;color:var(--green);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:28px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:26px;line-height:1;color:var(--sage)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin-top:10px;letter-spacing:.5px}
+.doplnit{background:#fff3b0;padding:1px 4px}
+@media(max-width:600px){.fgrid{grid-template-columns:1fr}}
+@media(max-width:480px){.btn{width:100%}}
+</style>
+
+<style>
+/* marquee band */
+.marquee{overflow:hidden;padding:22px 0}
+.marquee .track{display:flex;width:max-content;animation:mq 38s linear infinite}
+.marquee span{display:flex;align-items:center;gap:28px;padding-right:28px;white-space:nowrap;text-transform:uppercase;font-weight:600;letter-spacing:3px;font-size:clamp(13px,1.5vw,17px)}
+.marquee span b{font-weight:600;color:#f3ead7}
+.marquee i{width:7px;height:7px;border-radius:50%;background:#f3ead7;display:inline-block}
+.marquee a{position:absolute;inset:0;z-index:2}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* notched "ticket" frame, like the decor corners on spot-bistro.sk */
+.tk{position:relative;border:var(--line)}
+.tk>.n{position:absolute;width:40px;height:40px;border-radius:50%;background:var(--cream);border:var(--line);z-index:3}
+.tk>.n.tl{left:-21px;top:-21px}.tk>.n.tr{right:-21px;top:-21px}.tk>.n.bl{left:-21px;bottom:-21px}.tk>.n.br{right:-21px;bottom:-21px}
+.tk.paper>.n{background:var(--paper)}
+</style>
+<div class="marquee pattern" aria-label="Vianočná kapustnica – horúca aj s chlebom, od 10 porcií">
+  <a href="#objednavka" aria-label="Prejsť na objednávku"></a>
+  <div class="track" aria-hidden="true">
+    <span>Vianočná kapustnica <i></i> <b>Horúca až k vám</b> <i></i> Aj s chlebom <i></i> <b>8,90 € / porcia</b> <i></i> Od 10 porcií <i></i> <b>25 rokov v gastronómii</b> <i></i></span>
+    <span>Vianočná kapustnica <i></i> <b>Horúca až k vám</b> <i></i> Aj s chlebom <i></i> <b>8,90 € / porcia</b> <i></i> Od 10 porcií <i></i> <b>25 rokov v gastronómii</b> <i></i></span>
+  </div>
+</div>
+
+<style>
+.hero2{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:stretch}
+.hero2 .txt{padding:clamp(30px,5vw,72px);display:flex;flex-direction:column;gap:22px;justify-content:center}
+.hero2 h1{font-size:clamp(34px,4.6vw,60px);line-height:1.04;font-weight:500;text-transform:uppercase;color:var(--grey);text-wrap:balance}
+.hero2 h1 strong{display:block;color:var(--green);font-weight:700}
+.hero2 .sub{font-size:19px;line-height:1.45;font-weight:600;color:var(--green)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:var(--line);padding:7px 14px;font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:600;background:var(--paper)}
+.stage{position:relative;border-left:var(--line);background:var(--paper);padding:48px 40px 56px;display:grid;place-items:center;overflow:hidden}
+.stage::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 30%,rgba(97,124,99,.16),transparent 60%)}
+.stage .vid{position:relative;width:min(330px,72%);aspect-ratio:9/16;padding:12px;background:var(--cream)}
+.stage .vid video{width:100%;height:100%;object-fit:cover;background:var(--green)}
+.stage .ph{position:absolute;left:6%;bottom:9%;width:min(190px,34%);aspect-ratio:4/5;border:8px solid #fff;box-shadow:0 18px 40px rgba(31,67,49,.25);rotate:-6deg;z-index:4}
+.stage .ph img{width:100%;height:100%;object-fit:cover}
+.stamp{position:absolute;right:7%;top:9%;z-index:5;width:150px;height:150px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;text-align:center;rotate:10deg;box-shadow:0 12px 30px rgba(31,67,49,.3);outline:2px dashed rgba(255,255,255,.55);outline-offset:-10px}
+.stamp b{display:block;font-size:36px;line-height:1;font-weight:700}
+.stamp small{display:block;font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-top:5px;line-height:1.35}
+@media(max-width:900px){.hero2{grid-template-columns:1fr}.stage{border-left:0;border-top:var(--line);padding:40px 20px 50px}.stage .ph{left:4%}.stamp{right:4%;width:126px;height:126px}.stamp b{font-size:30px}}
+@media(max-width:420px){.stage .vid{width:78%}.stamp{width:108px;height:108px;top:5%}.stamp b{font-size:25px}.stamp small{font-size:9px;letter-spacing:1px}}
+</style>
+<section class="hero2">
+  <div class="txt">
+    <div class="kicker">Vianočná ponuka · Bratislava</div>
+    <h1>Poctivá vianočná kapustnica <strong>z našej kuchyne až na váš stôl</strong></h1>
+    <p class="sub">Vy chystáte posedenie. My sa postaráme o pohostenie.</p>
+    <p class="lead">Voňavá, sýta a pripravená podľa poctivej receptúry. Horúcu ju dovezieme do firmy, domov alebo na vianočné posedenie. A chlieb? Ten patrí k nej.</p>
+    <div class="chips"><span>Od 10 porcií</span><span>0,45 l porcia</span><span>Chlieb v cene</span><span>Horúca v termoske</span></div>
+    <div class="btns">
+      <a class="btn green" href="#formular">Objednať kapustnicu</a>
+      <a class="btn ghost" href="tel:+421910682443">0910 682 443</a>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="vid tk"><i class="n tl"></i><i class="n tr"></i><i class="n bl"></i><i class="n br"></i>
+      <video aria-label="Kapustnica sa varí v kuchyni SPOT Bistro" autoplay muted loop playsinline preload="metadata" poster="kapustnica-poster.jpg"><source src="kapustnica-video.mp4" type="video/mp4"></video>
+    </div>
+    <figure class="ph"><img src="foto-pot.jpg" alt="Veľký hrniec vianočnej kapustnice v kuchyni SPOT" loading="lazy"></figure>
+    <div class="stamp" aria-label="8,90 eur za porciu, chlieb v cene"><div><b>8,90 €</b><small>za porciu<br>aj s chlebom</small></div></div>
+  </div>
+</section>
+
+<style>
+.recipe{border-top:var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);padding:clamp(40px,6vw,80px) clamp(20px,5vw,70px);align-items:center}
+.board{background:var(--paper);padding:clamp(28px,4vw,46px) clamp(22px,4vw,44px)}
+.board .h2{margin:10px 0 6px}
+.board .lead{margin-bottom:22px}
+.board ul{list-style:none;margin:0;padding:0}
+.board li{display:flex;align-items:baseline;gap:10px;padding:11px 0}
+.board li b{font-size:18px;font-weight:600;color:var(--green);white-space:nowrap}
+.board li .dots{flex:1;border-bottom:2px dotted var(--taupe);translate:0 -4px;min-width:20px}
+.board li span{font-size:14px;letter-spacing:1px;text-align:right}
+.photos{position:relative;min-height:520px}
+.photos figure{position:absolute;margin:0;border:var(--line);padding:10px;background:var(--cream)}
+.photos figure img{width:100%;height:100%;object-fit:cover}
+.photos .p1{left:0;top:0;width:62%;aspect-ratio:3/4}
+.photos .p2{right:0;bottom:0;width:56%;aspect-ratio:4/5;z-index:2}
+.photos figcaption{position:absolute;left:-10px;bottom:22px;background:var(--green);color:#fff;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:7px 12px}
+.photos .p2 figcaption{left:auto;right:-10px}
+@media(max-width:900px){.recipe{grid-template-columns:1fr}.photos{min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:14px}.photos figure{position:relative;inset:auto;width:auto!important}.photos .p2{margin-top:40px}.board li{flex-wrap:wrap}.board li .dots{display:none}.board li span{width:100%;text-align:left}}
+</style>
+<section class="recipe">
+  <div class="board tk paper"><i class="n tl"></i><i class="n tr"></i><i class="n bl"></i><i class="n br"></i>
+    <div class="kicker">Tajomstvo našej kapustnice</div>
+    <h2 class="h2">Čo je v hrnci</h2>
+    <p class="lead">Šesť surovín, ktoré dávajú Vianociam chuť. Poctivý základ, údené mäso, vôňa hríbov a jemná sladkosť sliviek.</p>
+    <ul>
+      <li><b>Kyslá kapusta</b><i class="dots"></i><span>základ tradičnej chuti</span></li>
+      <li><b>Údené bravčové rebrá</b><i class="dots"></i><span>výrazná údená aróma</span></li>
+      <li><b>Údená krkovička</b><i class="dots"></i><span>sýta mäsová chuť</span></li>
+      <li><b>Domáca klobása</b><i class="dots"></i><span>poctivý charakter</span></li>
+      <li><b>Sušené hríby</b><i class="dots"></i><span>vôňa Vianoc</span></li>
+      <li><b>Sušené slivky</b><i class="dots"></i><span>jemný sladkastý kontrast</span></li>
+    </ul>
+  </div>
+  <div class="photos">
+    <figure class="p1"><img src="foto-meat.jpg" alt="Detail kapustnice s mäsom a klobásou" loading="lazy"><figcaption>Údené mäso a klobása</figcaption></figure>
+    <figure class="p2"><img src="foto-cabbage.jpg" alt="Detail kapustnice s kapustou a hríbmi" loading="lazy"><figcaption>Kapusta a hríby</figcaption></figure>
+  </div>
+</section>
+
+<style>
+.years{background:var(--green);color:#eef2ec;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,60px);padding:clamp(44px,6vw,84px) clamp(20px,5vw,70px);align-items:center;position:relative;overflow:hidden}
+.years .big{font-size:clamp(150px,20vw,280px);line-height:.8;font-weight:700;color:transparent;-webkit-text-stroke:2px #a9bfa9;letter-spacing:-6px}
+.years .big+p{font-size:clamp(20px,2.4vw,28px);text-transform:uppercase;letter-spacing:4px;font-weight:500;margin-top:18px;color:#fff}
+.years .kicker{color:#cfe0cf}
+.years h2{font-size:clamp(24px,2.8vw,34px);font-weight:500;text-transform:uppercase;line-height:1.25;margin:10px 0 16px;color:#fff}
+.years .story{letter-spacing:.5px;line-height:1.7;color:#dfe8de}
+.tl{list-style:none;margin:28px 0 0;padding:0;border-left:2px solid #a9bfa9}
+.tl li{position:relative;padding:0 0 20px 26px}
+.tl li::before{content:"";position:absolute;left:-8px;top:5px;width:14px;height:14px;border-radius:50%;background:var(--green);border:2px solid #f3ead7}
+.tl li:last-child{padding-bottom:0}.tl li:last-child::before{background:#f3ead7}
+.tl b{display:block;color:#fff;font-weight:600;font-size:17px}
+.tl span{font-size:14px;letter-spacing:.5px;color:#cfdccf}
+@media(max-width:860px){.years{grid-template-columns:1fr}}
+</style>
+<section class="years">
+  <div><div class="big" aria-hidden="true">25</div><p>rokov v gastronómii</p></div>
+  <div>
+    <div class="kicker">Prečo práve od nás</div>
+    <h2>Vieme, ako má chutiť skutočne dobrá kapustnica</h2>
+    <p class="story">Za SPOT Bistro stojí rodinná firma, ktorá vyrástla z bratislavských lahôdok. Varíme tak, ako sme sa to naučili od skutočných, vyučených kuchárov: podľa receptu, s poctivými surovinami a s časom, ktorý si dobré jedlo zaslúži.</p>
+    <ul class="tl">
+      <li><b>Rodinné lahôdky</b><span>Po roku 1989 – šaláty, desiatové polievky a domáce jedlá</span></li>
+      <li><b>Chlebíček na zavolanie</b><span>Takmer 20 rokov obložené chlebíčky na oslavy po celej Bratislave</span></li>
+      <li><b>SPOT Bistro &amp; Kantína</b><span>Raňajky a obedy na Kramároch – a teraz aj vianočná kapustnica k vám</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.bread2{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:28px;align-items:center;padding:40px clamp(20px,5vw,70px)}
+.bread2 svg{width:70px;height:70px}
+.bread2 h2{font-size:clamp(24px,3vw,34px);font-weight:500;text-transform:uppercase;line-height:1.15;margin:6px 0}
+.bread2 .kicker{color:#f3ead7}
+.bread2 p{letter-spacing:1px}
+.bread2 .tag{border:2px solid #f3ead7;padding:14px 20px;text-align:center;text-transform:uppercase;letter-spacing:2px;font-weight:600;rotate:-3deg;white-space:nowrap}
+@media(max-width:760px){.bread2{grid-template-columns:1fr;gap:14px}.bread2 svg{width:48px;height:48px}.bread2 .tag{justify-self:start}}
+</style>
+<div class="bread2 pattern">
+  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13c0-6 4-9 9-9s9 3 9 9v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2ZM8 7l3 5m3-6 3 5"/></svg>
+  <div><div class="kicker">Kapustnica a chlieb patria k sebe</div><h2>Chlieb už nemusíte riešiť</h2><p>Ku kapustnici vám pribalíme aj chlieb. Stačí pripraviť stôl a môžete servírovať.</p></div>
+  <div class="tag">Chlieb v cene</div>
+</div>
+
+<style>
+.occ{padding:clamp(44px,6vw,80px) clamp(20px,5vw,70px)}
+.occ .h2{text-align:center;margin-bottom:44px}
+.occ-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}
+.occ-card{padding:34px 28px;display:flex;flex-direction:column;gap:10px;background:var(--cream)}
+.occ-card .who{font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:700;color:var(--taupe)}
+.occ-card h3{font-size:24px;font-weight:600;color:var(--green);line-height:1.2}
+.occ-card p{letter-spacing:.8px;font-size:15px}
+.occ-card svg{width:40px;height:40px;color:var(--sage);margin-bottom:6px}
+.occ-card.dark{background:var(--green);color:#e4ece3;border-color:var(--green)}
+.occ-card.dark h3{color:#fff}.occ-card.dark .who{color:#c9d9c8}.occ-card.dark svg{color:#f3ead7}
+.occ-card.dark>.n{background:var(--cream)}
+@media(max-width:860px){.occ-grid{grid-template-columns:1fr;gap:30px;max-width:520px;margin:0 auto}}
+</style>
+<section class="occ" style="border-top:var(--line)">
+  <h2 class="h2">Jeden hrniec. Veľa dôvodov stretnúť sa.</h2>
+  <div class="occ-grid">
+    <article class="occ-card tk"><i class="n tl"></i><i class="n tr"></i><i class="n bl"></i><i class="n br"></i>
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1m4 0h1M9 13h1m4 0h1M10 21v-4h4v4"/></svg>
+      <span class="who">Pre firmy a kolektívy</span><h3>Firemné večierky</h3><p>Kapustnicu dovezieme priamo do vašej firmy, pripravenú na spoločné pohostenie.</p></article>
+    <article class="occ-card tk dark"><i class="n tl"></i><i class="n tr"></i><i class="n bl"></i><i class="n br"></i>
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m2 11 10-9 10 9M5 9v12h14V9M10 21v-7h4v7"/></svg>
+      <span class="who">Pre rodinu</span><h3>Rodinné stretnutia</h3><p>Užite si čas s blízkymi bez hodín strávených varením.</p></article>
+    <article class="occ-card tk"><i class="n tl"></i><i class="n tr"></i><i class="n bl"></i><i class="n br"></i>
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6H9l3-6ZM6 14l6-6 6 6M4 20l8-8 8 8M12 20v2"/></svg>
+      <span class="who">Pre priateľov a organizácie</span><h3>Vianočné posedenia</h3><p>Poctivá kapustnica pre priateľov, organizácie aj väčšie kolektívy. Už od 10 porcií.</p></article>
+  </div>
+</section>
+
+<style>
+.steps{border-top:var(--line);padding:clamp(44px,6vw,80px) clamp(20px,5vw,70px);background:var(--paper)}
+.steps .h2{text-align:center;margin-bottom:46px}
+.steps ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;position:relative}
+.steps ol::before{content:"";position:absolute;left:16%;right:16%;top:38px;border-top:2px dashed var(--sage)}
+.steps li{text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px;position:relative}
+.steps .dot{width:78px;height:78px;border-radius:50%;background:var(--cream);border:var(--line);display:grid;place-items:center;font-size:26px;font-weight:700;color:var(--green);margin-bottom:8px}
+.steps li:nth-child(2) .dot{background:var(--green);color:#fff;border-color:var(--green)}
+.steps h3{font-size:21px;font-weight:600;color:var(--green)}
+.steps p{font-size:15px;letter-spacing:.8px;max-width:30ch}
+@media(max-width:760px){.steps ol{grid-template-columns:1fr;gap:26px}.steps ol::before{left:39px;right:auto;top:20px;bottom:20px;border-top:0;border-left:2px dashed var(--sage)}.steps li{text-align:left;align-items:flex-start;padding-left:100px;min-height:78px}.steps .dot{position:absolute;left:0;top:0}}
+</style>
+<section class="steps">
+  <h2 class="h2">Od našej kuchyne k vášmu stolu v troch krokoch</h2>
+  <ol>
+    <li><span class="dot">01</span><h3>Objednajte si kapustnicu</h3><p>Telefonicky alebo cez formulár. Minimálny odber je 10 porcií (5 l termoska).</p></li>
+    <li><span class="dot">02</span><h3>Horúca aj s chlebom</h3><p>Privezieme ju v termoske, pripravenú na servírovanie. Ku kapustnici patrí aj chlieb.</p></li>
+    <li><span class="dot">03</span><h3>Termosku vyzdvihneme</h3><p>Po posedení použitý riad a termosku vyzdvihneme. Za termosku sa účtuje záloha.</p></li>
+  </ol>
+</section>
+
+<style>
+.order2{border-top:var(--line);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.calc{background:var(--green);color:#e8efe7;padding:clamp(32px,5vw,60px) clamp(22px,4vw,50px);display:flex;flex-direction:column;gap:20px}
+.calc .kicker{color:#cfe0cf}
+.calc h2{font-size:clamp(26px,3vw,35px);font-weight:500;text-transform:uppercase;line-height:1.2;color:#fff}
+.calc label{font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:600}
+.calc .count{display:flex;align-items:baseline;gap:12px;color:#fff}
+.calc .count output{font-size:clamp(64px,8vw,92px);line-height:1;font-weight:700}
+.calc .count span{font-size:18px;letter-spacing:2px;text-transform:uppercase}
+.calc input[type=range]{width:100%;accent-color:#f3ead7;height:32px;cursor:pointer}
+.calc .scale{display:flex;justify-content:space-between;font-size:12px;letter-spacing:1px;margin-top:-10px;opacity:.8}
+.calc .res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid #a9bfa9}
+.calc .res div{padding:14px 10px;text-align:center}
+.calc .res div+div{border-left:2px solid #a9bfa9}
+.calc .res b{display:block;font-size:clamp(20px,2.4vw,26px);color:#fff;white-space:nowrap}
+.calc .res small{font-size:11px;letter-spacing:1.5px;text-transform:uppercase}
+.calc .note{font-size:13px;letter-spacing:.5px;opacity:.85}
+.calc .phone{display:flex;align-items:center;gap:14px;flex-wrap:wrap;border-top:2px solid #a9bfa9;padding-top:20px;margin-top:auto}
+.calc .phone a{font-size:clamp(26px,3vw,34px);font-weight:700;color:#fff;text-decoration:none;white-space:nowrap}
+.calc .phone small{display:block;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+@media(max-width:900px){.order2{grid-template-columns:1fr}}
+</style>
+<div class="order2" id="objednavka">
+  <section class="calc" aria-labelledby="calc-h">
+    <div class="kicker">Vianoce sa blížia</div>
+    <h2 id="calc-h">Koľko vás bude?</h2>
+    <label for="osoby">Počet porcií</label>
+    <div class="count"><output id="osobyOut" for="osoby">15</output><span>porcií</span></div>
+    <input id="osoby" type="range" min="10" max="100" step="1" value="15" aria-describedby="calc-res">
+    <div class="scale" aria-hidden="true"><span>10</span><span>50</span><span>100+</span></div>
+    <div class="res" id="calc-res" aria-live="polite">
+      <div><b id="cLit">6,75 l</b><small>kapustnice</small></div>
+      <div><b id="cTerm">2</b><small>termosky</small></div>
+      <div><b id="cPrice">133,50 €</b><small>aj s chlebom</small></div>
+    </div>
+    <p class="note">Rátajte jednu porciu 0,45 l na osobu. Cena je bez prípadnej dopravy a zálohy za termosku. Viac ako 100 porcií? Zavolajte nám.</p>
+    <div class="phone"><div><small>Radšej telefonicky?</small><a href="tel:+421910682443">0910 682 443</a></div></div>
+  </section>
+  <section class="order-form" id="formular">
+    <div class="kicker">Objednávka kapustnice</div>
+    <h2 class="h2">Pošlite nám objednávku</h2>
+    <p class="lead">Kapustnica s chlebom za 8,90 € / porcia. Minimálny odber 10 porcií. Objednávky aj na <a href="mailto:info@spot-bistro.sk">info@spot-bistro.sk</a>.</p>
+    <form id="kapform" novalidate>
+      <input type="hidden" name="access_key" value="ee2eef3d-a3cb-462b-8c33-34f739b653c0">
+      <input type="hidden" name="subject" value="Nová objednávka vianočnej kapustnice">
+      <input type="hidden" name="from_name" value="kapustnica.spot-bistro.sk">
+      <div class="fgrid">
+        <label>Meno a priezvisko<input autocomplete="name" name="meno" required></label>
+        <label>Telefón<input autocomplete="tel" name="telefon" required type="tel" inputmode="tel"></label>
+        <label>E-mail<input autocomplete="email" name="email" required type="email"></label>
+        <label>Počet porcií (od 10)<input id="porcie" min="10" name="porcie" required step="1" type="number" value="15" inputmode="numeric"></label>
+        <label>Dátum dovozu<input id="datum" name="datum" required type="date"></label>
+        <label>Čas dovozu<select name="cas" required><option value="">Vyberte čas</option><option>9:00 – 11:00</option><option>11:00 – 13:00</option><option>13:00 – 15:00</option><option>Iný čas – uvediem v poznámke</option></select></label>
+        <label class="full">Adresa dovozu<input autocomplete="street-address" name="adresa" required placeholder="Ulica, číslo, mesto"></label>
+        <label class="full">Poznámka <span class="opt">(nepovinné)</span><textarea name="poznamka" rows="3" placeholder="Názov firmy, poschodie, kontaktná osoba na mieste…"></textarea></label>
+        <label class="hp" aria-hidden="true">Nevypĺňať<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
+      </div>
+      <div class="estimate">Cena kapustnice s chlebom: <strong id="estimate">133,50 €</strong><small>Bez prípadnej ceny dopravy a zálohy za termosku.</small></div>
+      <button class="btn green" type="submit" id="sendbtn">Odoslať objednávku →</button>
+      <p class="formerr" id="formerr" role="alert" hidden></p>
+      <p class="formnote">Objednávka je záväzná až po telefonickom potvrdení z našej strany. Ozveme sa vám čo najskôr.</p>
+    </form>
+    <div class="formok" id="formok" hidden tabindex="-1">
+      <h3>Ďakujeme, objednávku máme.</h3>
+      <p>Čoskoro sa vám ozveme a potvrdíme termín dovozu. Ak sa ponáhľate, zavolajte nám na <a href="tel:+421910682443">0910 682 443</a>.</p>
+    </div>
+  </section>
+</div>
+
+<style>
+.faq2{border-top:var(--line);display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,5vw,70px);padding:clamp(44px,6vw,80px) clamp(20px,5vw,70px)}
+.faq2 .h2{margin-top:10px}
+.faq2 .side p{margin-top:16px;letter-spacing:.8px}
+.faq2 .side a{color:var(--green);font-weight:700}
+@media(max-width:860px){.faq2{grid-template-columns:1fr}}
+</style>
+<section class="faq2 faq" id="otazky">
+  <div class="side"><div class="kicker">Časté otázky</div><h2 class="h2">Čo potrebujete vedieť pred objednávkou</h2><p>Nenašli ste odpoveď? Zavolajte na <a href="tel:+421910682443">0910 682 443</a>.</p></div>
+  <div class="faq-list">
+    <details><summary>Do kedy treba kapustnicu objednať?</summary><p><span class="doplnit">[DOPLNIŤ: napr. najneskôr 2 pracovné dni vopred; posledný termín dovozu pred Vianocami je …]</span></p></details>
+    <details><summary>Kam kapustnicu dovážate a koľko stojí doprava?</summary><p><span class="doplnit">[DOPLNIŤ: zóna dovozu, napr. Bratislava a okolie; cena dopravy alebo od akého počtu porcií je zadarmo]</span></p></details>
+    <details><summary>V čom kapustnicu privezete?</summary><p>V termoske, aby prišla horúca a pripravená na servírovanie. Minimálny odber je 10 porcií, čo je jedna 5-litrová termoska. Po posedení termosku vyzdvihneme.</p></details>
+    <details><summary>Koľko je záloha za termosku?</summary><p>Za termosku sa účtuje záloha <span class="doplnit">[DOPLNIŤ: suma]</span>, ktorú vám vrátime pri jej vyzdvihnutí.</p></details>
+    <details><summary>Koľko je jedna porcia a čo je v cene?</summary><p>Porcia má 0,45 l a stojí 8,90 €. V cene je aj chlieb.</p></details>
+    <details><summary>Ako sa platí?</summary><p><span class="doplnit">[DOPLNIŤ: v hotovosti / kartou pri prevzatí / faktúrou pre firmy]</span></p></details>
+    <details><summary>Obsahuje kapustnica alergény?</summary><p><span class="doplnit">[DOPLNIŤ: zoznam alergénov podľa receptúry]</span></p></details>
+  </div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:430px minmax(0,1fr);border-top:var(--line)}
+.contact>div:first-child{border-right:var(--line);padding:30px 20px 40px;text-align:center}
+.contact h2{font-size:35px;font-weight:500;text-transform:uppercase;line-height:1.4;margin:20px 0 36px}
+.contact .addr,.contact .info{font-size:17px;letter-spacing:5px;line-height:34px}
+.contact .info a{display:block;text-decoration:none}.contact .info a:hover{color:var(--green)}
+.contact .line{height:2px;width:280px;max-width:100%;margin:36px auto;background:var(--sage)}
+.contact .open{max-width:280px;margin:0 auto;font-size:17px;letter-spacing:5px;text-transform:uppercase}
+.contact .open div{display:flex;justify-content:space-between;margin-bottom:16px}
+.map{padding:27px}
+.map a{display:block;height:100%;min-height:300px;background:#ece6dc url("https://spot-bistro.sk/assets/map3.png") center/cover no-repeat;position:relative}
+.map a span{position:absolute;left:50%;top:50%;translate:-50% -50%;background:var(--green);color:#fff;padding:10px 18px;font-size:14px;letter-spacing:2px;text-transform:uppercase;white-space:nowrap}
+.map a:hover{opacity:.85}
+@media(max-width:1024px){.contact{grid-template-columns:350px minmax(0,1fr)}.contact h2{margin:0 0 20px}}
+@media(max-width:850px){.contact{display:block}.contact>div:first-child{border-right:0}.contact .addr,.contact .info,.contact .open{letter-spacing:3px}}
+</style>
+<section class="contact" aria-labelledby="kontakt">
+  <div>
+    <h2 id="kontakt">Kontakt</h2>
+    <p class="addr">SPOT Bistro a Kantína<br>Limbová 2<br>821 09 Bratislava</p>
+    <div class="line"></div>
+    <div class="open"><div><span>Po-Pi</span><span>07:30-15:00</span></div><div><span>So-Ne</span><span>Zatvorené</span></div></div>
+    <div class="line"></div>
+    <p class="info"><a href="mailto:info@spot-bistro.sk">info@spot-bistro.sk</a><a href="tel:+421910682443">0910 682 443</a></p>
+  </div>
+  <div class="map"><a href="https://maps.app.goo.gl/MSGUJZ1nysgQiuP86" target="_blank" rel="noreferrer" aria-label="Otvoriť mapu v Google Maps"><span>Limbová 2 · mapa</span></a></div>
+</section>
+</div>
+
+<style>
+.site-footer{max-width:1290px;margin:0 auto 60px;border:var(--line);border-top:0;font-family:"Josefin Sans",sans-serif;font-weight:600;color:#efefef}
+.site-footer .pattern{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;padding:8px 20px}
+.site-footer .div{width:2px;height:70%;background:#efefef;align-self:center}
+.site-footer .col{padding:54px 20px 54px 60px;font-size:15px;letter-spacing:1.5px;line-height:24px}
+.site-footer a{color:inherit;text-decoration:none}.site-footer a:hover{color:var(--green)}
+.site-footer .links a{display:block;margin-bottom:14px;text-transform:uppercase}
+.site-footer .soc{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;text-transform:uppercase;text-align:center;padding:40px 20px}
+.site-footer .soc div{display:flex;gap:18px}
+.site-footer .soc a{width:42px;height:42px;border:2px solid #efefef;border-radius:50%;display:grid;place-items:center}
+.site-footer .soc a:hover{border-color:var(--green)}
+.site-footer .soc svg{width:20px;height:20px}
+@media(max-width:1330px){.site-footer{margin-inline:20px}}
+@media(max-width:1023px){.site-footer .pattern{grid-template-columns:1fr auto 1fr}.site-footer .div:nth-of-type(2){display:none}.site-footer .soc{grid-column:1/-1}.site-footer .col{padding:44px 20px}}
+@media(max-width:650px){.site-footer{margin-inline:10px}.site-footer .pattern{display:flex;flex-direction:column;text-align:center}.site-footer .div{display:none}.site-footer .col{padding:26px 20px 10px}.site-footer .copy{order:3;padding-bottom:30px}}
+.callbar{display:none}
+@media(max-width:760px){.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--cream);border-top:var(--line)}
+.callbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;font:600 15px "Public Sans",sans-serif;letter-spacing:1px;text-transform:uppercase;text-decoration:none}
+.callbar .c1{background:var(--green);color:#fff}.callbar .c2{border:var(--line);color:var(--green);background:#fff}body{padding-bottom:76px}}
+</style>
+<footer class="site-footer">
+  <div class="pattern">
+    <div class="col copy">2026 © SPOT Bistro &amp; Kantína.<br>Všetky práva vyhradené.</div>
+    <span class="div" aria-hidden="true"></span>
+    <nav class="col links" aria-label="Odkazy v pätičke"><a href="https://spot-bistro.sk/kto-sme">Kto sme</a><a href="https://spot-bistro.sk/ochrana-osobnych-udajov">Ochrana osobných údajov</a><a href="https://spot-bistro.sk/obchodne-podmienky">Obchodné podmienky</a></nav>
+    <span class="div" aria-hidden="true"></span>
+    <div class="soc"><span>Staňte sa naším fanúšikom na:</span><div>
+      <a href="https://www.instagram.com/spot_bistro/" target="_blank" rel="noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.facebook.com/spot.bistro.kantina/" target="_blank" rel="noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21h2.9Z"/></svg></a>
+    </div></div>
+  </div>
+</footer>
+<div class="callbar" aria-label="Rýchla objednávka"><a href="tel:+421910682443" class="c1">Zavolať</a><a href="#formular" class="c2">Objednať online</a></div>
+
+<script>
+{
+const nav=document.getElementById('mnav'),mb=document.querySelector('.menu-btn');
+const setNav=o=>{nav.classList.toggle('open',o);nav.setAttribute('aria-hidden',!o);mb.setAttribute('aria-expanded',o)};
+mb.addEventListener('click',()=>setNav(true));
+nav.querySelectorAll('.shade,.x,nav a').forEach(el=>el.addEventListener('click',()=>setNav(false)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setNav(false)});
+
+const fmt=new Intl.NumberFormat('sk-SK',{style:'currency',currency:'EUR'});
+const nf=new Intl.NumberFormat('sk-SK',{maximumFractionDigits:2});
+const q=document.getElementById('porcie'),est=document.getElementById('estimate');
+const rg=document.getElementById('osoby'),ro=document.getElementById('osobyOut');
+const cL=document.getElementById('cLit'),cT=document.getElementById('cTerm'),cP=document.getElementById('cPrice');
+const calc=n=>{ro.textContent=n+(n>=100?'+':'');cL.textContent=nf.format(n*0.45)+' l';cT.textContent=Math.max(1,Math.ceil(n*0.45/5));cP.textContent=fmt.format(n*8.9)};
+const upd=()=>{const n=Number(q.value);const ok=Number.isInteger(n)&&n>=10;est.textContent=ok?fmt.format(n*8.9):'min. 10 porcií';if(ok){rg.value=Math.min(n,100);calc(n)}};
+q.addEventListener('input',upd);
+rg.addEventListener('input',()=>{const n=Number(rg.value);q.value=n;calc(n);est.textContent=fmt.format(n*8.9)});
+upd();
+const d=document.getElementById('datum'),t=new Date();t.setDate(t.getDate()+1);
+d.min=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
+const f=document.getElementById('kapform'),err=document.getElementById('formerr'),btn=document.getElementById('sendbtn'),ok=document.getElementById('formok');
+const fail=m=>{err.textContent=m+' Prosím, zavolajte nám na 0910 682 443.';err.hidden=false};
+f.addEventListener('submit',async e=>{
+  e.preventDefault();err.hidden=true;
+  if(!f.checkValidity()){f.reportValidity();return}
+  if(Number(q.value)<10){fail('Minimálny odber je 10 porcií.');return}
+  btn.disabled=true;btn.textContent='Odosielam…';
+  try{
+    const data=Object.fromEntries(new FormData(f));
+    data.cena=est.textContent;
+    const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok||!j.success)throw new Error('');
+    f.hidden=true;ok.hidden=false;ok.focus();
+  }catch(x){fail(x.message||'Objednávku sa nepodarilo odoslať.');btn.disabled=false;btn.textContent='Odoslať objednávku →'}
+});
+}
+</script>
+</body>
+</html>
